@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6e0140/v1
 canonical_location: https://kanripo.org/bkk/KR6e0140/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 五相智識頌
   identifiers:
@@ -21,9 +21,9 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 1, filename: KR6e0140_001.yaml, hash: 'sha256:8972e7bcdde5becf23c4057dd449d44db77c59bbcee17bbf4f91ff88792a326d'}
+  - {seq: 1, filename: KR6e0140_001.yaml, hash: 'sha256:e7fbdf06212a119ac716306c4edf604d62377ac85c956504f4384454c05a3111'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6e0140_001.markers.yaml, hash: 'sha256:61ee52651b47d4019437194222283f9cdafe5105c671154526321ecd0b7e01f6'}
+  - {seq: 1, role: markers, filename: assets/KR6e0140_001.markers.yaml, hash: 'sha256:9791d28ea92b96a795a5f5ef128f5d49d4bca81199a2b11eb68004dda63c864b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -65,4 +65,7 @@ table_of_contents:
   label: No. 1022-B
   type: mulu
   level: 1
-hash: sha256:af2f1f69d707f2662d023b10beb469c5f52da0495484658df7a3e85bb40e93d5
+hash: sha256:15f55efe3ce00f647807aba7f484a4e2e4ba2de410ba1753a3940c58146b2c5b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
